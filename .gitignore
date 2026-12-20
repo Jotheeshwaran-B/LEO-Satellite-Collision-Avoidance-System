@@ -1,0 +1,20 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+
+# Simulink generated files
+slprj/
+codegen/
+*.slxc
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
